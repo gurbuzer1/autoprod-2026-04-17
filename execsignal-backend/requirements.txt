@@ -1,0 +1,10 @@
+fastapi>=0.111.0,<0.112
+uvicorn[standard]>=0.30.0,<0.31
+pydantic>=2.7.0,<3
+pydantic-settings>=2.3.0,<3
+pydantic[email]>=2.7.0,<3
+sqlalchemy>=2.0.30,<3
+aiosqlite>=0.20.0,<1
+apscheduler>=3.10.4,<4
+httpx>=0.27.0,<0.28
+openai>=1.35.0,<2

@@ -1,0 +1,7 @@
+**/__pycache__/
+*.pyc
+*.pyo
+.env
+execsignal-backend/execsignal.db
+execsignal-frontend/node_modules/
+execsignal-frontend/dist/
